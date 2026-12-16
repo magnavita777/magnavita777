@@ -1,6 +1,6 @@
 # Kayke Magnavita
 
-**Software Engineering student · IT Support** — I come from logistics and retail operations, so I know how a company runs day to day. Now I'm bringing that experience into tech.
+**Software Engineering student · IT Support**. I come from logistics and retail operations, so I know how a company runs day to day. Now I'm bringing that experience into tech.
 
 Currently in my 2nd semester of Software Engineering at Anhanguera, in Salvador, Brazil. Looking for an internship or entry-level opportunity in IT Support. Technical degrees in Electrotechnics and Logistics.
 
@@ -15,9 +15,10 @@ Currently in my 2nd semester of Software Engineering at Anhanguera, in Salvador,
 
 ## Projects
 
-- **[Sales Analysis in Python](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/analise-de-vendas)** — SQLite and pandas pipeline with revenue, average ticket and charts by category
-- **[Library Management System](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/sistema-de-biblioteca)** — book registration, listing and search in Python, with input validation and a genre chart
-- **[Process Modeling](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/modelagem-de-processos)** — corporate travel flow in BPMN 2.0 and a UML use case diagram for hotel management
+- **[Sales Analysis in Python](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/analise-de-vendas)**: SQLite and pandas pipeline with revenue, average ticket and charts by category
+- **[Library Management System](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/sistema-de-biblioteca)**: book registration, listing and search in Python, with input validation and a genre chart
+- **[Process Modeling](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/modelagem-de-processos)**: corporate travel flow in BPMN 2.0 and a UML use case diagram for hotel management
+- **[Password Generator](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/gerador-de-senhas)**: random password generator in Python with user defined length, mixing letters, numbers and symbols
 
 All projects live in [Estudos-Engenharia-Software](https://github.com/magnavita777/Estudos-Engenharia-Software), organized with code and documentation.
 
