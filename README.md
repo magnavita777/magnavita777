@@ -19,6 +19,7 @@ Currently in my 2nd semester of Software Engineering at Anhanguera, in Salvador,
 - **[Library Management System](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/sistema-de-biblioteca)**: book registration, listing and search in Python, with input validation and a genre chart
 - **[Process Modeling](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/modelagem-de-processos)**: corporate travel flow in BPMN 2.0 and a UML use case diagram for hotel management
 - **[Sales Analysis in Python](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/analise-de-vendas)**: SQLite and pandas pipeline with revenue, average ticket and charts by category
+- **[Iris Flower Classification with Machine Learning](https://github.com/magnavita777/Estudos-Engenharia-Software/tree/main/projetos/classificacao-iris-ml)**: TensorFlow neural network that classifies the three Iris species, around 93% test accuracy
 
 All projects live in [Estudos-Engenharia-Software](https://github.com/magnavita777/Estudos-Engenharia-Software), organized with code and documentation.
 
